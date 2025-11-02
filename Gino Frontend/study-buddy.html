@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Study Buddy - Student App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <h1>Study & Wellness App</h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="tasks.html">Tasks</a></li>
+      <li><a href="journal.html">Journal</a></li>
+      <li><a href="study-buddy.html">AI Study Buddy</a></li>
+      <li><a href="notes.html">Notes</a></li>
+      <li><a href="chatbot.html">Chatbot</a></li>
+      <li><a href="profile.html">Profile</a></li>
+    </ul>
+  </nav>
+
+  <main class="dashboard">
+    <section class="study-buddy-section">
+      <h2>AI Study Buddy</h2>
+      <input type="file" id="fileUpload">
+      <button id="summarizeBtn">Summarize</button>
+      <button id="generateFlashcardsBtn">Generate Flashcards</button>
+      <button id="quizBtn">Quiz Me</button>
+
+      <div class="study-output" id="studyOutput">
+        <!-- Summaries and flashcards will appear here -->
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
